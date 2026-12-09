@@ -1,5 +1,10 @@
 # Changelog
 
+## V6 — Control Styling
+
+- Refined the segmented controls, their selected and focus states, and spacing.
+- Restyled the playback button as an outlined circle and adjusted control sizing for touch screens.
+
 ## V4 — Chart Control Layout
 
 - Moved sorting and district-count controls beside the Bar Chart Race heading, with wrapping on narrow screens.
