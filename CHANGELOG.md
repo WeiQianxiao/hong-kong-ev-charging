@@ -1,0 +1,17 @@
+# Changelog
+
+## v1.1.0 — Share Mode and Label Refinement
+
+- Added a Number / Share (%) switch that updates both charts.
+- Refined the highlighted district labels in the Line Chart.
+
+## v1.0.0 — Initial Public Release
+
+- Interactive Bar Chart Race and Line Chart.
+- Historical public EV charger data across Hong Kong's 18 districts, 2015–2025.
+- Top 5 and All 18 display options.
+- Ascending and descending sorting.
+- Direct timeline scrubbing within the Line Chart.
+- Integrated Play / Pause / Replay.
+- Fixed highlighting of five key districts.
+- Simplified interface and responsive design.
