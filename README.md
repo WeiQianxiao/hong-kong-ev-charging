@@ -10,6 +10,7 @@ The visualization credits Hong Kong’s Environmental Protection Department and 
 
 ## Features
 
+- Switch both charts between charger counts and share of the Hong Kong total.
 - Animated Bar Chart Race with five-district and All 18 views and high-to-low and low-to-high sorting.
 - Full historical Line Chart highlighting Kowloon City, Kwun Tong, Sha Tin, Tai Po and Tuen Mun.
 - Linked timeline with click and drag scrubbing and a single Play / Pause / Replay button.

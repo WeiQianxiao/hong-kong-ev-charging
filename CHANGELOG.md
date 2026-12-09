@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.0 — Share Mode and Label Refinement
+
+- Added a Number / Share (%) switch that updates both charts.
+- Refined the highlighted district labels in the Line Chart.
+
 ## v1.0.0 — Initial Public Release
 
 - Interactive Bar Chart Race and Line Chart.
