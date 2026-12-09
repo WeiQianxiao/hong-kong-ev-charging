@@ -1,5 +1,10 @@
 # Changelog
 
+## V4 — Chart Control Layout
+
+- Moved sorting and district-count controls beside the Bar Chart Race heading, with wrapping on narrow screens.
+- Kept the shared Number / Share (%) control above both charts.
+
 ## v1.1.0 — Share Mode and Label Refinement
 
 - Added a Number / Share (%) switch that updates both charts.

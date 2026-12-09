@@ -19,13 +19,17 @@ html,body{margin:0;background:#fff}
   .ev-viz .sub{font-size:13.5px;margin-bottom:10px}
 }
 .ev-viz.compact .hd{display:none}
-.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:12px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start;align-items:center;margin-bottom:10px}
 .seg{display:inline-flex;border:1px solid #BFC4C9;border-radius:3px;overflow:hidden}
 .seg button{font:inherit;font-size:13px;min-height:34px;padding:5px 11px;background:#fff;color:var(--c-text);border:0;border-right:1px solid #BFC4C9;cursor:pointer;white-space:nowrap}
 .seg button:last-child{border-right:0}
 .seg button[aria-pressed="true"]{background:var(--c-text);color:#fff}
+.bhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;margin:0 0 4px}
+.bctrls{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-left:auto}
 @media (max-width:480px){
-  .controls{gap:6px;margin-bottom:10px}
+  .controls{gap:6px;margin-bottom:8px}
+  .bhead{gap:6px;margin-bottom:4px}
+  .bctrls{margin-left:0}
   .seg button{font-size:12px;min-height:32px;padding:4px 8px}
 }
 .ev-viz button:focus-visible,.ev-viz svg:focus-visible{outline:2px solid #285BB8;outline-offset:2px}
@@ -94,10 +98,14 @@ html,body{margin:0;background:#fff}
   <div id="evWarn" role="alert"></div>
   <div class="controls">
     <div class="seg" id="evMetricSeg" role="group" aria-label="Metric shown in both charts"></div>
-    <div class="seg" id="evSortSeg" role="group" aria-label="Sort order of districts in the bar chart"></div>
-    <div class="seg" id="evBarsSeg" role="group" aria-label="Number of districts shown in the bar chart"></div>
   </div>
-  <div class="ctitle" id="evBarTitle"></div>
+  <div class="bhead">
+    <span class="ctitle" id="evBarTitle"></span>
+    <div class="bctrls">
+      <div class="seg" id="evSortSeg" role="group" aria-label="Sort order of districts in the bar chart"></div>
+      <div class="seg" id="evBarsSeg" role="group" aria-label="Number of districts shown in the bar chart"></div>
+    </div>
+  </div>
   <div class="barwrap" id="evBarWrap">
     <div class="yearmark" aria-hidden="true"><div class="yr" id="evYear"></div><div class="ytot" id="evTotal"></div></div>
     <svg id="evBarSvg" role="group" aria-label="Animated bar chart of public EV chargers by district" aria-describedby="evDesc"></svg>
